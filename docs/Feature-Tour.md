@@ -70,7 +70,7 @@ $$
 
 Footnotes keep the main text short.[^note] They render on both sites and in the repo view, but the GitHub Wiki shows them as plain text.
 
-[^note]: Check footnotes in the Azure DevOps mirror too before relying on them; that isn't tested in this demo.
+[^note]: This is the footnote text. On the two sites it appears at the bottom of the page with a link back to where it was cited.
 
 ## Tabs
 
